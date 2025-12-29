@@ -1,0 +1,39 @@
+{
+  "name": "node-lab-work",
+  "version": "1.0.0",
+  "description": "Лабораторная работа по Node.js",
+  "main": "index.js",
+  "scripts": {
+    "init": "npm install dotenv bcrypt nodemon",
+    "start": "NODE_ENV=development node modeDetector.js",
+    "dev": "nodemon modeDetector.js",
+    "build": "NODE_ENV=production node modeDetector.js",
+    "deploy": "NODE_ENV=domain node modeDetector.js",
+    "test": "node testAll.js",
+    "test-dotenv": "node index.js",
+    "test-os": "node os/index.js",
+    "test-fs": "node testFs.js",
+    "test-bcrypt": "node bcryptTest.js",
+    "use-modules": "node use.js",
+    "create-env-files": "node createEnvFiles.js",
+    "clean": "node cleanProject.js"
+  },
+  "keywords": [
+    "nodejs",
+    "lab",
+    "javascript",
+    "os",
+    "fs",
+    "modules"
+  ],
+  "author": "Ваше Имя",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^16.0.0",
+    "bcrypt": "^5.1.0",
+    "nodemon": "^2.0.20"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
